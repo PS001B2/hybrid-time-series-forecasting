@@ -1,0 +1,21 @@
+# Virtual Environment
+hf_env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Model files (we'll add later)
+*.h5
+*.keras
+*.pkl
